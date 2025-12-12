@@ -1,0 +1,5 @@
+{
+  "name": "VulnScan Pro",
+  "description": "A comprehensive CVE detection and vulnerability scanner dashboard featuring real-time scanning visualization, risk analytics, and detailed security reporting.",
+  "requestFramePermissions": []
+}
